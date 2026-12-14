@@ -1,0 +1,42 @@
+{
+  "model_name": "ExtraTrees",
+  "feature_names": [
+    "f_khz",
+    "L1_uH",
+    "L2_uH",
+    "gap_mm",
+    "dx_mm",
+    "dy_mm",
+    "theta_deg"
+  ],
+  "target_names": [
+    "k",
+    "eta_wpt",
+    "eta_aligned",
+    "Pload_W"
+  ],
+  "error_margins_95": {
+    "k": 0.023231902783227565,
+    "eta_wpt": 0.02066575076361453,
+    "eta_aligned": 0.0037301546029306085,
+    "Pload_W": 6112.495503149171
+  },
+  "margin_definition": "95th percentile absolute residual over random validation plus independent boundary stress set; conservative heuristic, not a formal guarantee",
+  "training_seed": 42,
+  "n_random_samples": 20000,
+  "n_boundary_calibration_samples": 1500,
+  "n_boundary_test_samples": 1500,
+  "train_fraction": 0.7,
+  "validation_fraction": 0.15,
+  "test_fraction": 0.15,
+  "simulator_seconds": 0.01275961900000766,
+  "fit_seconds": 0.8577862610000011,
+  "selection_metric": "mean target-wise validation NRMSE, each RMSE divided by that target's validation range",
+  "selection_score_LinearRegression": 0.09792636564182029,
+  "selection_score_ExtraTrees": 0.022153212714694427,
+  "config": {
+    "n_estimators": 200,
+    "min_samples_leaf": 6,
+    "max_depth": 14
+  }
+}

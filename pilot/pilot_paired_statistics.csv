@@ -1,0 +1,2 @@
+metric,n_paired_seeds,mean_ML,mean_exact,mean_paired_difference_ML_minus_exact,difference_95CI_low,difference_95CI_high,paired_t,p_value,normalization_scales_f1_f2_f3_f4,reference_point_normalized,monte_carlo_points
+HV_MC,3,0.44842659159375015,0.4287556487812501,0.019670942812499998,-0.11480356059253964,0.15414544621753964,0.629392439799683,0.5934013852743866,"1,10,0.1,50",1.05,200000

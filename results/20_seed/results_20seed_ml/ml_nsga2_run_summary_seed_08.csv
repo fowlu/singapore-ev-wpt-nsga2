@@ -1,0 +1,2 @@
+seed,search_mode,n_final_population,n_ml_feasible,n_exact_feasible,n_exact_feasible_nondominated,min_cv_exact,mean_abs_eta_wpt_error,mean_abs_eta_aligned_error,mean_abs_Pload_error_W,saved_rows,selection_status
+8,ml_surrogate,60,60,60,58,0.0,0.0014264547295755991,0.0021241467317876907,425.8794787487293,58,exact_feasible_nondominated

@@ -1,0 +1,114 @@
+{
+  "geographic": {
+    "n_candidates": 50,
+    "max_service_distance_km": 8.0
+  },
+  "ev_demand": {
+    "ev_count_2024": 26339,
+    "peak_fraction": 0.02,
+    "total_peak_vehicles": 526.78,
+    "daily_km": 50.0,
+    "km_per_kwh": 5.8,
+    "charge_interval_days": 5.5,
+    "session_energy_kwh": 47.41379310344828,
+    "total_sessions_day": 4788.909090909091
+  },
+  "wpt": {
+    "power_kw": 7.7,
+    "frequency_khz": [
+      81.39,
+      90.0
+    ],
+    "L1_uH": [
+      35.0,
+      45.0
+    ],
+    "L2_uH": [
+      65.0,
+      75.0
+    ],
+    "C1_nF": [
+      65.0,
+      115.0
+    ],
+    "C2_nF": [
+      40.0,
+      60.0
+    ],
+    "gap_mm": [
+      100.0,
+      250.0
+    ],
+    "misalignment_x_mm": [
+      -100.0,
+      100.0
+    ],
+    "misalignment_y_mm": [
+      -100.0,
+      100.0
+    ],
+    "angle_deg": [
+      -10.0,
+      10.0
+    ],
+    "RL_ohm": 12.0,
+    "resonance_tolerance": 0.02,
+    "aligned_efficiency_min": 0.85,
+    "output_power_min_w": 7700.0
+  },
+  "processor": {
+    "reference": "ESP32-S3",
+    "vdd": [
+      3.0,
+      3.6
+    ],
+    "frequency_options_mhz": [
+      40,
+      80,
+      160,
+      240
+    ],
+    "latency_limit_ms": 100.0,
+    "workload": {
+      "sense": 120000,
+      "estimate": 420000,
+      "control": 360000,
+      "fault": 180000,
+      "comm": 160000,
+      "log": 80000
+    },
+    "cycles_per_instruction": 1.5
+  },
+  "infrastructure": {
+    "node_capacity_vehicles": 30
+  },
+  "optimization": {
+    "population": 200,
+    "generations": 300,
+    "crossover_probability": 0.9,
+    "sbx_eta": 15.0,
+    "polynomial_mutation_eta": 20.0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  }
+}

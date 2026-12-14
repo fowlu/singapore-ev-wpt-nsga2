@@ -1,0 +1,5 @@
+layer,file,basis,status
+LTA EV population,lta_electric_car_population.csv,Official uploaded LTA dataset; electric fuel_type aggregated by year,Observed
+Singapore road network,singapore_major_roads.geojson,Official uploaded National Map Line; major roads + expressways + slip roads,Observed
+Candidate charging nodes,candidate_nodes_preliminary.csv,Model-generated from road sampling and KMeans; not observed charging stations,Model-derived
+Spatial EV demand q_i,NOT YET CREATED,Requires a defensible spatial demand proxy; do not fabricate it,Pending

@@ -1,0 +1,2 @@
+WPT_efficiency,WPT_output_power_W,CPU_energy_Wh_day,CPU_latency_s,active_nodes,CV,F1_1minus_efficiency,F2_energy,F3_latency,F4_active_nodes,f_khz,L1_uH,L2_uH,gap_mm,VDD,cpu_freq_mhz,cores,C1_nF,C2_nF,aligned_efficiency,resonance_detuning
+0.9099662595458422,7720.044882730377,4.597870927837552,0.01564500656386524,50.0,0.0,0.0900337404541578,4.597870927837552,0.01564500656386524,50.0,85.0,40.0,70.0,150.0,3.3,160,2.0,87.64808273558633,50.08461870604933,0.9099662595458422,0.0
